@@ -34,3 +34,7 @@ user_data/strategies/*.backup
 
 # Blacklist config - shared, not secret
 !user_data/config_blacklist.json
+
+# Blacklist auto-sync - generated on VPS / local overrides
+user_data/config_blacklist_auto.json
+user_data/blacklist_exceptions.txt
