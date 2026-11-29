@@ -38,3 +38,9 @@ user_data/strategies/*.backup
 # Blacklist auto-sync - generated on VPS / local overrides
 user_data/config_blacklist_auto.json
 user_data/blacklist_exceptions.txt
+
+# Secrets copies, DB, backups - never commit
+.env*
+*.sqlite*
+*.bak*
+*.backup
